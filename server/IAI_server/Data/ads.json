@@ -1,0 +1,74 @@
+[
+  {
+    "Id": "839f1c8e-9542-4387-8e29-6c3e08fe6a07",
+    "Title": "כותרת ",
+    "Description": "תוכן כותרת ",
+    "Price": 200,
+    "Category": "ירקות",
+    "Contact": {
+      "Name": "יוסי",
+      "Phone": "05266522541",
+      "Email": "yosi@gmail.com"
+    },
+    "Location": null,
+    "CreatedAt": "2025-11-06T09:51:17.0226016+00:00",
+    "UpdatedAt": "2025-11-06T09:51:17.0226016+00:00"
+  },
+  {
+    "Id": "4dbab46d-fa02-475a-995a-262ba086ebd4",
+    "Title": "מודעה מכוניות ",
+    "Description": "תוכן מודעה מכוניות ",
+    "Price": 200,
+    "Category": "מכוניות ",
+    "Contact": {
+      "Name": "משה",
+      "Phone": "0556654425",
+      "Email": "moshe@gmail.com"
+    },
+    "Location": {
+      "Address": "קרן היסוד 25 בת ים",
+      "Lat": 32.0047771,
+      "Lng": 34.7513617
+    },
+    "CreatedAt": "2025-11-06T09:56:36.4644728+00:00",
+    "UpdatedAt": "2025-11-06T09:56:36.4644728+00:00"
+  },
+  {
+    "Id": "b85785dc-d07c-42fa-9861-d9e4efa0f87a",
+    "Title": "מודעה אשדוד",
+    "Description": "תוכן מודעה אשדוד",
+    "Price": 100,
+    "Category": "שווארמה",
+    "Contact": {
+      "Name": "או'שרית אלמוזלינו",
+      "Phone": "0552254478",
+      "Email": "oshrit@gmail.com"
+    },
+    "Location": {
+      "Address": "הרצל 17 אשדוד",
+      "Lat": 31.7966624,
+      "Lng": 34.6436038
+    },
+    "CreatedAt": "2025-11-06T09:58:08.3913999+00:00",
+    "UpdatedAt": "2025-11-06T09:58:47.3330264+00:00"
+  },
+  {
+    "Id": "4d6f71de-6618-411a-a5e2-4230315798a5",
+    "Title": "צומת נכסים ",
+    "Description": "צומת נכסים  תיאור ",
+    "Price": 1000000,
+    "Category": null,
+    "Contact": {
+      "Name": "רמי11",
+      "Phone": "0526350902",
+      "Email": null
+    },
+    "Location": {
+      "Address": "בלפור 20 אשקלון",
+      "Lat": 31.6895236,
+      "Lng": 34.5790408
+    },
+    "CreatedAt": "2025-12-01T06:32:38.6587765+00:00",
+    "UpdatedAt": "2025-12-01T06:34:23.4443547+00:00"
+  }
+]
